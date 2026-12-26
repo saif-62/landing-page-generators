@@ -10,6 +10,7 @@ A good **landing page generator** fixes that leak. It lets you build a focused p
 
 This guide narrows the field to 12. You will see what each one does well, where it falls short, what it costs, and who should actually buy it.
 
+
 ---
 
 ## Table of Contents
